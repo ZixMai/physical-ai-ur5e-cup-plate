@@ -1,0 +1,169 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "parameters": {},
+  "max_steps": 195,
+  "success_rate": 0.625,
+  "successes": 5,
+  "n": 8,
+  "wilson_95": [
+    0.30574239460262737,
+    0.8631557141764026
+  ],
+  "episodes": [
+    {
+      "seed": 50000,
+      "goal_slot": 0,
+      "success": false,
+      "steps": 195,
+      "reward": -1.7639161105961776,
+      "failure": "timeout",
+      "release_mm": 35.457930692411374,
+      "contact_vz_abs": null,
+      "contact_to_release_ms": null,
+      "rim": null,
+      "xy_mm": 302.6550598144531,
+      "gentle": false
+    },
+    {
+      "seed": 50001,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 140,
+      "reward": 89.22044633528792,
+      "failure": "",
+      "release_mm": -0.8572959917153566,
+      "contact_vz_abs": 0.032565918454820125,
+      "contact_to_release_ms": 163,
+      "rim": false,
+      "xy_mm": 2.828747272491455,
+      "gentle": true
+    },
+    {
+      "seed": 50002,
+      "goal_slot": 0,
+      "success": false,
+      "steps": 195,
+      "reward": -1.8399024128434407,
+      "failure": "timeout",
+      "release_mm": 37.6263350563083,
+      "contact_vz_abs": null,
+      "contact_to_release_ms": null,
+      "rim": null,
+      "xy_mm": 287.7117919921875,
+      "gentle": false
+    },
+    {
+      "seed": 50003,
+      "goal_slot": 0,
+      "success": false,
+      "steps": 195,
+      "reward": 3.215614964751349,
+      "failure": "timeout",
+      "release_mm": 4.127974145168912,
+      "contact_vz_abs": 0.07905747420677325,
+      "contact_to_release_ms": 479,
+      "rim": false,
+      "xy_mm": 17.02302360534668,
+      "gentle": false
+    },
+    {
+      "seed": 50004,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 140,
+      "reward": 89.20222063738652,
+      "failure": "",
+      "release_mm": -0.7550087542524397,
+      "contact_vz_abs": 0.03256506059947333,
+      "contact_to_release_ms": 158,
+      "rim": false,
+      "xy_mm": 2.437825918197632,
+      "gentle": true
+    },
+    {
+      "seed": 50005,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 140,
+      "reward": 89.24406065987407,
+      "failure": "",
+      "release_mm": -0.81293064094623,
+      "contact_vz_abs": 0.03278056093825687,
+      "contact_to_release_ms": 163,
+      "rim": false,
+      "xy_mm": 2.782003164291382,
+      "gentle": true
+    },
+    {
+      "seed": 50006,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 140,
+      "reward": 89.36849814161742,
+      "failure": "",
+      "release_mm": -0.771321522969548,
+      "contact_vz_abs": 0.03276848876177943,
+      "contact_to_release_ms": 161,
+      "rim": false,
+      "xy_mm": 8.5729398727417,
+      "gentle": true
+    },
+    {
+      "seed": 50007,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 140,
+      "reward": 89.28486613762902,
+      "failure": "",
+      "release_mm": -0.7262255597596523,
+      "contact_vz_abs": 0.03297679541526405,
+      "contact_to_release_ms": 162,
+      "rim": false,
+      "xy_mm": 3.442021608352661,
+      "gentle": true
+    }
+  ],
+  "by_goal_slot": {
+    "0": {
+      "n": 8,
+      "successes": 5,
+      "success_rate": 0.625
+    }
+  },
+  "runtime_provenance": {
+    "environment_sha256": "2f5a756808e8b68697b288370c057fffe2686a43a523b002390aa1856f994443",
+    "scenes_sha256": "eb33e12c32b9bb155520464b91201c7b931992cd743b0d6f614003c2c5d39177",
+    "mujoco_version": "3.3.7",
+    "reward_version": 3,
+    "success_version": 2
+  },
+  "checkpoint": "runs/pilot_low/proprio/best.ts",
+  "kind": "bc",
+  "checkpoint_sha256": "de2e0958f14ff94644e6e648d03d02c592f2141cdeee453586a73d9c6d3530ae",
+  "gentle_count": 5,
+  "release_mm": {
+    "n": 8,
+    "median": -0.740617157006046,
+    "min": -0.8572959917153566,
+    "max": 37.6263350563083
+  },
+  "contact_vz_abs": {
+    "n": 6,
+    "median": 0.03277452485001815,
+    "min": 0.03256506059947333,
+    "max": 0.07905747420677325
+  },
+  "contact_to_release_ms": {
+    "n": 6,
+    "median": 162.5,
+    "min": 158,
+    "max": 479
+  },
+  "xy_mm": {
+    "n": 8,
+    "median": 6.00748074054718,
+    "min": 2.437825918197632,
+    "max": 302.6550598144531
+  }
+}

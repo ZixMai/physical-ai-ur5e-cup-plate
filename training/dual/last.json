@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "algorithm": "PPO",
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "timesteps": 165888,
+  "parameter_delta_l2": 10.92834186553955,
+  "seed": 2,
+  "reward_stage": "place",
+  "sha256": "604f66ad7be21de28a44bb911f61850ef4c48429031e0c8d91b4b76056a7b0f3",
+  "config": {
+    "seed": 2,
+    "n_steps": 256,
+    "batch_size": 256,
+    "n_epochs": 8,
+    "learning_rate": 0.00065,
+    "gamma": 0.995,
+    "ent_coef": 0.0001,
+    "device": "cpu",
+    "transfer": "runs/ppo/stage_010/last.zip",
+    "transfer_sha256": "22e167a0ad8ea13e65c6008ba3ef9670e0761259c5f3f291e5848cecfcbf2b18",
+    "n_envs": 6,
+    "architecture": "DualPolicy",
+    "auxiliary": "Approach",
+    "fine_tune_lr": 8e-05
+  }
+}

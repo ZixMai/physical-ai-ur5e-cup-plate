@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "measured": "cf9baac1518d3504280bb386a5dac1b01b3cecbf380ddaab36f3ad3cd774b1f9",
+    "distributed": "c72a77a0c2a9435c7bc3c58703f6b5c94576898d65555986de32ce8c93564817",
+    "paths_only": true,
+    "comparison_frames": 1350
+  },
+  "proprio": {
+    "measured": "487ba706726581861ec3257d61ffbf782d8e7c65e055e8650941d1c257ed22ca",
+    "distributed": "0e467085178e554d907d72ca2d99a6e98689c241af55a0e119c6212e22394d61",
+    "paths_only": true,
+    "comparison_frames": 1350
+  },
+  "robust": {
+    "measured": "f3ebf90ecdde6f076ad442c53e27b794f50ff7f38ad4a62be7bc95746f140aa4",
+    "distributed": "e190bc17ab68e0e04e454332262f0c96675e52477d8250aeb0cff489a48c0470",
+    "paths_only": true,
+    "comparison_frames": 1350
+  },
+  "quarter": {
+    "measured": "27f0fb99e18d8333f7ca8e96c9cce61010c5c166627424f34ac9feea0da187e5",
+    "distributed": "06ec198882799dd97629b0295c5231c0100867cc7141ddfa1d4dcdc7d75e90f9",
+    "paths_only": true,
+    "comparison_frames": 1350
+  },
+  "previous": {
+    "measured": "c28d026dcef510154c09c49779c2f00e77ccaef55cf3029cd41e7533d849963c",
+    "distributed": "c8eebb6610bf74f55a17a3d202904e4812ab5a66f9fae9ab4b76d333c6c297d2",
+    "paths_only": true,
+    "comparison_frames": 1350
+  }
+}

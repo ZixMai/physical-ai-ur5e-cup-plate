@@ -1,0 +1,169 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "parameters": {},
+  "max_steps": 195,
+  "success_rate": 1.0,
+  "successes": 8,
+  "n": 8,
+  "wilson_95": [
+    0.6755924351161198,
+    1.0
+  ],
+  "episodes": [
+    {
+      "seed": 50000,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 142,
+      "reward": 89.15863578477004,
+      "failure": "",
+      "release_mm": -0.8845179534954783,
+      "contact_vz_abs": 0.03374396867125564,
+      "contact_to_release_ms": 168,
+      "rim": false,
+      "xy_mm": 4.43204927444458,
+      "gentle": true
+    },
+    {
+      "seed": 50001,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 139,
+      "reward": 89.27008917312406,
+      "failure": "",
+      "release_mm": -0.8224632065489401,
+      "contact_vz_abs": 0.03162322912373291,
+      "contact_to_release_ms": 152,
+      "rim": false,
+      "xy_mm": 3.6120471954345703,
+      "gentle": true
+    },
+    {
+      "seed": 50002,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 140,
+      "reward": 89.39837313030475,
+      "failure": "",
+      "release_mm": -0.29615468927640665,
+      "contact_vz_abs": 0.03230120877031808,
+      "contact_to_release_ms": 142,
+      "rim": false,
+      "xy_mm": 4.433337688446045,
+      "gentle": true
+    },
+    {
+      "seed": 50003,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 141,
+      "reward": 89.30426992130108,
+      "failure": "",
+      "release_mm": -0.7589527474621827,
+      "contact_vz_abs": 0.031600200124090025,
+      "contact_to_release_ms": 148,
+      "rim": false,
+      "xy_mm": 3.7531611919403076,
+      "gentle": true
+    },
+    {
+      "seed": 50004,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 139,
+      "reward": 89.23741073846415,
+      "failure": "",
+      "release_mm": -0.8224169719758812,
+      "contact_vz_abs": 0.03227336100096092,
+      "contact_to_release_ms": 155,
+      "rim": false,
+      "xy_mm": 3.584047794342041,
+      "gentle": true
+    },
+    {
+      "seed": 50005,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 139,
+      "reward": 89.32190182098961,
+      "failure": "",
+      "release_mm": -0.8154976730962993,
+      "contact_vz_abs": 0.03201095036041342,
+      "contact_to_release_ms": 153,
+      "rim": false,
+      "xy_mm": 3.638591766357422,
+      "gentle": true
+    },
+    {
+      "seed": 50006,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 139,
+      "reward": 89.13818383815718,
+      "failure": "",
+      "release_mm": -0.7587203287810484,
+      "contact_vz_abs": 0.0332003668356528,
+      "contact_to_release_ms": 161,
+      "rim": false,
+      "xy_mm": 4.838656425476074,
+      "gentle": true
+    },
+    {
+      "seed": 50007,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 140,
+      "reward": 89.19753328940251,
+      "failure": "",
+      "release_mm": -0.7270697451538521,
+      "contact_vz_abs": 0.03270133611839762,
+      "contact_to_release_ms": 162,
+      "rim": false,
+      "xy_mm": 2.759225845336914,
+      "gentle": true
+    }
+  ],
+  "by_goal_slot": {
+    "0": {
+      "n": 8,
+      "successes": 8,
+      "success_rate": 1.0
+    }
+  },
+  "runtime_provenance": {
+    "environment_sha256": "2f5a756808e8b68697b288370c057fffe2686a43a523b002390aa1856f994443",
+    "scenes_sha256": "eb33e12c32b9bb155520464b91201c7b931992cd743b0d6f614003c2c5d39177",
+    "mujoco_version": "3.3.7",
+    "reward_version": 3,
+    "success_version": 2
+  },
+  "checkpoint": "runs/context/proprio/best.ts",
+  "kind": "bc",
+  "checkpoint_sha256": "487ba706726581861ec3257d61ffbf782d8e7c65e055e8650941d1c257ed22ca",
+  "gentle_count": 8,
+  "release_mm": {
+    "n": 8,
+    "median": -0.787225210279241,
+    "min": -0.8845179534954783,
+    "max": -0.29615468927640665
+  },
+  "contact_vz_abs": {
+    "n": 8,
+    "median": 0.0322872848856395,
+    "min": 0.031600200124090025,
+    "max": 0.03374396867125564
+  },
+  "contact_to_release_ms": {
+    "n": 8,
+    "median": 154.0,
+    "min": 142,
+    "max": 168
+  },
+  "xy_mm": {
+    "n": 8,
+    "median": 3.6958764791488647,
+    "min": 2.759225845336914,
+    "max": 4.838656425476074
+  }
+}

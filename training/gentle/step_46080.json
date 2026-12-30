@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "algorithm": "PPO",
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "timesteps": 46080,
+  "parameter_delta_l2": 0.03349578380584717,
+  "seed": 37,
+  "sha256": "93abce42b813a2e4dab2223813d54c4844d824a22b583aa888fd2f669c48f0d0",
+  "config": {
+    "seed": 37,
+    "n_steps": 192,
+    "batch_size": 192,
+    "n_epochs": 6,
+    "learning_rate": 0.00018,
+    "gamma": 0.995,
+    "device": "cpu",
+    "transfer": "runs/dual/last.zip",
+    "transfer_sha256": "604f66ad7be21de28a44bb911f61850ef4c48429031e0c8d91b4b76056a7b0f3",
+    "n_envs": 6,
+    "architecture": "GentlePolicy",
+    "auxiliary": "SoftReward"
+  }
+}

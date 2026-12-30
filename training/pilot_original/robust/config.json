@@ -1,0 +1,1975 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "data_format": "lerobot_v3",
+  "use_proprio": true,
+  "seed": 0,
+  "architecture": "RidgeBC",
+  "alpha": 1.0,
+  "rgb_gain": 0.006,
+  "prop_gain": 0.025,
+  "train_episode_keys": [
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20000,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20001,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20002,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20003,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20004,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20005,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20006,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20007,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20008,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20009,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20010,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20011,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20012,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20013,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20014,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20015,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20016,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20017,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20018,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20019,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20020,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20021,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20022,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20023,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20024,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20025,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20026,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20027,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20028,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20029,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20030,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20031,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20032,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20033,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20034,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20035,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20036,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20037,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20038,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20039,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20040,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20041,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20042,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20043,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20044,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20045,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20046,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20047,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20048,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20049,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20050,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20051,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20052,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20053,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20054,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20055,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20056,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20057,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20058,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20059,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20060,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20061,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20062,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20063,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20064,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20065,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20066,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20067,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20068,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20069,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20070,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20071,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20072,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20073,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20074,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20075,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20076,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20077,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20078,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20079,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20080,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20081,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20082,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20083,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20084,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20085,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20086,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20087,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20088,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20089,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20090,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20091,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20092,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20093,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20094,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20095,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20096,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.49,
+              0.46059999999999995,
+              0.39690000000000003,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20097,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.15,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20098,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.65,
+              0.65,
+              0.65
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 20099,
+      "task": "cup_plate"
+    }
+  ],
+  "val_episode_keys": [
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7,
+              0.7,
+              0.7
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30000,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.54,
+              0.5076,
+              0.43740000000000007,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30001,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.1,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30002,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7,
+              0.7,
+              0.7
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30003,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.54,
+              0.5076,
+              0.43740000000000007,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30004,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.1,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30005,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7,
+              0.7,
+              0.7
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30006,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.54,
+              0.5076,
+              0.43740000000000007,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30007,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.1,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30008,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7,
+              0.7,
+              0.7
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30009,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.54,
+              0.5076,
+              0.43740000000000007,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30010,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.1,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30011,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7,
+              0.7,
+              0.7
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30012,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.54,
+              0.5076,
+              0.43740000000000007,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30013,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.1,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30014,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7,
+              0.7,
+              0.7
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30015,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.54,
+              0.5076,
+              0.43740000000000007,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30016,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "friction": [
+              1.1,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30017,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7,
+              0.7,
+              0.7
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30018,
+      "task": "cup_plate"
+    },
+    {
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.54,
+              0.5076,
+              0.43740000000000007,
+              1
+            ]
+          }
+        }
+      },
+      "robot": "ur5e",
+      "seed": 30019,
+      "task": "cup_plate"
+    }
+  ]
+}
